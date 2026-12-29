@@ -14,7 +14,7 @@ permissions:
 
 env:
   TF_WORKING_DIR: environments/dev
-  AWS_REGION: ap-south-1
+  AWS_REGION: us-east-1
 
 jobs:
   terraform-ci: 
